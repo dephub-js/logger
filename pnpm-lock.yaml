@@ -8,11 +8,11 @@ importers:
   .:
     devDependencies:
       '@dephub/eslint-ts':
-        specifier: ^1.1.0
-        version: 1.1.0(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0))(typescript@6.0.3)
+        specifier: ^1.1.1
+        version: 1.1.1(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0))(typescript@6.0.3)
       '@dephub/tsb':
-        specifier: ^1.0.3
-        version: 1.0.3
+        specifier: ^1.0.4
+        version: 1.0.4
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -39,46 +39,39 @@ packages:
         integrity: sha512-tg+/fHidqcD3cDa1n3CzrGjCVL9UzxP4UORvMgNtR1qSa3k95v8qkD3JfigHJwkoyec3ewI4pDlSIvWbs709pQ==,
       }
 
-  '@dephub/colors@1.0.2':
+  '@dephub/colors@1.0.4':
     resolution:
       {
-        integrity: sha512-4oH/wwICwYFMuXu3B3rvdtzxg4570nr54dF/BHbuiHsVddwbjXdf9WPLOEBTmXaMNZBJ+7r4j00x4iRM6Kuy5A==,
+        integrity: sha512-ms7CSNgAgLR76okaYsHgwpj2d+uyo4WwdeVWeEUSCw6A0KcV0Pqn2VwLF6rKvON8VU/PCEIf4lwblSfXW2Zw6w==,
       }
     engines: { node: '>=24.0.0' }
 
-  '@dephub/command@3.0.2':
+  '@dephub/command@3.0.3':
     resolution:
       {
-        integrity: sha512-YXSIilVB/D1i/I4bwGJyrEwO0fd7v1V0srSewR1K+FYoLP3Q64ahe3DCZLpJjEepWWpv/r4+r+GHb3E91nmzrQ==,
+        integrity: sha512-FhN+17PffRnibeAtCM8Zhrc1wIW5ndjj6UT5lYxuVDi9BRMiq0ha+Skd4HDgNoekHqhnaeiOyYsFk7aBpzxe+g==,
       }
     engines: { node: '>=24.0.0' }
     hasBin: true
 
-  '@dephub/eslint-js@1.1.0':
+  '@dephub/eslint-js@1.1.1':
     resolution:
       {
-        integrity: sha512-yr/zoA0z8yyEiWc/KibK6qN6WOqa2hiyDeXLv70/EErR01+b8JYbEK+2i5klkHpykBF4LzEsRhGJO047Aprzig==,
+        integrity: sha512-K3qAj1iAQbGi0rYgBfINpvMAeC0gH/hvVwEeDWyjFWyrh+WS9Q7dz1SGlPJ3Pwv84/05qFM3g5R4uEEHMQjxPw==,
       }
     engines: { node: '>=24.0.0' }
 
-  '@dephub/eslint-ts@1.1.0':
+  '@dephub/eslint-ts@1.1.1':
     resolution:
       {
-        integrity: sha512-LSoJjJcSDE7WpgFSM1iTysdp2AH4vvnc/F2yQE11QHTrCdmdsFqixP74LgM4vKPwLIEAkrxD/SArWjDUVb4IjQ==,
+        integrity: sha512-Rty95ryQyYL0OlKikkxWBk9x1r1A/noLPtzcEuQunWs21tRCtcedqg9hzyr89MBn5PrPLHmazGsSZIV+lb61Mg==,
       }
     engines: { node: '>=24.0.0' }
 
-  '@dephub/table@1.0.1':
+  '@dephub/tsb@1.0.4':
     resolution:
       {
-        integrity: sha512-V/by+Fyfykx1zgoHj4qhOYwT8whihAfjxfkFvmNZFur2P56Hdv4ryhXc8fNST2Nmd0BYW07sIZ6eXaM+i6i3Mw==,
-      }
-    engines: { node: '>=24.0.0' }
-
-  '@dephub/tsb@1.0.3':
-    resolution:
-      {
-        integrity: sha512-uyFlklKdJa25LceM07aZH7jpVLd7IjFqyC6UY0mBoxbEFLwcmOADb8/mednhpf5cWA62JRdq7iDfQHH2pR+aAA==,
+        integrity: sha512-3YIhgbbgiG/tJdbc68oOfe9n7V0aGEkU3u5nJLgOWOmyAREnXVCICKFua4qyMeuz4tDInL8+dmnMsV7ow25R8Q==,
       }
     engines: { node: '>=24.0.0' }
     hasBin: true
@@ -1096,10 +1089,10 @@ packages:
       eslint-import-resolver-webpack:
         optional: true
 
-  eslint-plugin-import-x@4.20.4:
+  eslint-plugin-import-x@4.20.5:
     resolution:
       {
-        integrity: sha512-yQKYwPDIe4S/F59sqE2x3nsQVEbOC3WcSH1rVnkgWs0M8cIRyBIbW9VgOwu2LtrXAvFZ7F3Cdk34gZYdkvN5DQ==,
+        integrity: sha512-XdXiy7Lxh+K5wy4rWIIrZ+sGWI/fdwxCmc2qg67MiHCd+J3lRWZX/UuZBCHHCN1+lvqInMmmhCYobmWl+4hqtw==,
       }
     engines: { node: ^18.18.0 || ^20.9.0 || >=21.1.0 }
     peerDependencies:
@@ -2323,19 +2316,17 @@ snapshots:
       hashery: 3.0.6
       keyv: 5.6.0
 
-  '@dephub/colors@1.0.2': {}
+  '@dephub/colors@1.0.4': {}
 
-  '@dephub/command@3.0.2':
-    dependencies:
-      '@dephub/table': 1.0.1
+  '@dephub/command@3.0.3': {}
 
-  '@dephub/eslint-js@1.1.0(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(typescript@6.0.3)':
+  '@dephub/eslint-js@1.1.1(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(typescript@6.0.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.17.0)
       '@types/eslint': 9.6.1
       eslint: 10.17.0
       eslint-config-prettier: 10.2.0(eslint@10.17.0)
-      eslint-plugin-import-x: 4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0)
+      eslint-plugin-import-x: 4.20.5(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0)
       eslint-plugin-perfectionist: 5.14.0(eslint@10.17.0)(typescript@6.0.3)
       eslint-plugin-prettier: 5.5.7(@types/eslint@9.6.1)(eslint-config-prettier@10.2.0(eslint@10.17.0))(eslint@10.17.0)(prettier@3.10.3)
       eslint-plugin-promise: 7.3.0(eslint@10.17.0)
@@ -2355,14 +2346,14 @@ snapshots:
       - tsrs
       - typescript
 
-  '@dephub/eslint-ts@1.1.0(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0))(typescript@6.0.3)':
+  '@dephub/eslint-ts@1.1.1(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0))(typescript@6.0.3)':
     dependencies:
-      '@dephub/eslint-js': 1.1.0(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(typescript@6.0.3)
+      '@dephub/eslint-js': 1.1.1(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(typescript@6.0.3)
       '@types/eslint': 9.6.1
       '@typescript-eslint/parser': 8.77.0(eslint@10.17.0)(typescript@6.0.3)
       eslint: 10.17.0
-      eslint-import-resolver-typescript: 4.4.6(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-import-x@4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0))(eslint@10.17.0)
-      eslint-plugin-import-x: 4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0)
+      eslint-import-resolver-typescript: 4.4.6(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-import-x@4.20.5(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0))(eslint@10.17.0)
+      eslint-plugin-import-x: 4.20.5(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0)
       typescript-eslint: 8.77.0(eslint@10.17.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - '@typescript-eslint/eslint-plugin'
@@ -2375,12 +2366,10 @@ snapshots:
       - tsrs
       - typescript
 
-  '@dephub/table@1.0.1': {}
-
-  '@dephub/tsb@1.0.3':
+  '@dephub/tsb@1.0.4':
     dependencies:
-      '@dephub/colors': 1.0.2
-      '@dephub/command': 3.0.2
+      '@dephub/colors': 1.0.4
+      '@dephub/command': 3.0.3
       '@typescript/native': typescript@7.1.2
 
   '@eslint-community/eslint-utils@4.10.1(eslint@10.17.0)':
@@ -3009,7 +2998,7 @@ snapshots:
       - supports-color
     optional: true
 
-  eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-import-x@4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0))(eslint@10.17.0):
+  eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-import-x@4.20.5(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0))(eslint@10.17.0):
     dependencies:
       debug: 4.4.3
       eslint: 10.17.0
@@ -3021,7 +3010,7 @@ snapshots:
       unrs-resolver: 1.13.0
     optionalDependencies:
       eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)
-      eslint-plugin-import-x: 4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0)
+      eslint-plugin-import-x: 4.20.5(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0)
     transitivePeerDependencies:
       - '@typescript-eslint/utils'
       - supports-color
@@ -3037,7 +3026,7 @@ snapshots:
       - supports-color
     optional: true
 
-  eslint-plugin-import-x@4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0):
+  eslint-plugin-import-x@4.20.5(@typescript-eslint/parser@8.77.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.17.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.9)(eslint@10.17.0):
     dependencies:
       cjs-module-lexer: 2.3.0
       comment-parser: 1.5.0
